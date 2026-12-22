@@ -1,0 +1,15 @@
+check_name,severity,affected_records,percentage
+missing_product_name,PASS,0,0.0
+missing_product_url,PASS,0,0.0
+missing_source_collection_url,PASS,0,0.0
+missing_minimum_price,PASS,0,0.0
+non_positive_minimum_price,PASS,0,0.0
+maximum_below_minimum,PASS,0,0.0
+starting_price_with_maximum,PASS,0,0.0
+missing_subcategory,INFO,687,98.85
+missing_product_type,INFO,687,98.85
+missing_category_memberships,INFO,8,1.15
+unknown_availability,INFO,685,98.56
+missing_comparison_price,INFO,691,99.42
+invalid_observation_date,PASS,0,0.0
+duplicate_product_url,PASS,0,0.0

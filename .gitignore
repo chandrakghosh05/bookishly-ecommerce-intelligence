@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+data/quarantine/
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Power BI temporary files
+**/~$*
+**/.pbi/
+**/Cache.abf
+
+# Full-catalogue derived reports
+reports/data_quality/informational_data_gaps.csv
+
+# Local inventory
+reports/project_file_inventory.csv

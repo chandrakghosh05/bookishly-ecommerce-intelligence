@@ -1,0 +1,10 @@
+metric,value
+total_records,695
+total_columns,17
+duplicate_rows,0
+duplicate_product_urls,0
+duplicate_product_names,0
+starting_price_products,166
+sold_out_products,10
+unique_categories,5
+unique_currencies,1

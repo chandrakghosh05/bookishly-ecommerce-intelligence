@@ -1,0 +1,11 @@
+﻿source_name,source_url,source_type,collection_date,collection_method,notes
+Bookishly homepage,https://www.bookishly.co.uk/,official storefront,2026-12-21,public HTML/web fetch,Homepage featured assortment and category navigation
+Bookishly product sitemap,https://www.bookishly.co.uk/sitemap_products_1.xml?from=208278309&to=16248616059260,official sitemap,2026-12-21,public sitemap fetch,Public product URLs and current sitemap metadata
+Bookishly collection sitemap,https://www.bookishly.co.uk/sitemap_collections_1.xml?from=26137441&to=706416542076,official sitemap,2026-12-21,public sitemap fetch,Public collection URLs and current collection metadata
+Bookishly UCP profile,https://www.bookishly.co.uk/.well-known/ucp,official agent commerce profile,2026-12-21,public JSON fetch,Read-only discovery metadata for shopping capabilities
+Bookishly agent instructions,https://www.bookishly.co.uk/agents.md,official agent guidance,2026-12-21,public text fetch,Canonical browsing and agent interaction guidance
+Bookishly All Art Prints,https://www.bookishly.co.uk/collections/all-literary-art-prints,official storefront collection,2026-12-21,public collection listing,156 products listed; UK market GBP prices captured from collection cards
+Bookishly Books,https://www.bookishly.co.uk/collections/books-subscriptions,official storefront collection,2026-12-21,public collection listing,97 products listed; UK market GBP prices captured from collection cards
+Bookishly Stationery,https://www.bookishly.co.uk/collections/stationery-cards,official storefront collection,2026-12-21,public collection listing,190 products listed; UK market GBP prices captured from collection cards
+Bookishly Home,https://www.bookishly.co.uk/collections/home,official storefront collection,2026-12-21,public collection listing,207 products listed; UK market GBP prices captured from collection cards
+Bookishly Literary Clothing,https://www.bookishly.co.uk/collections/literary-clothing,official storefront collection,2026-12-21,public collection listing,38 products listed; UK market GBP prices captured from collection cards
