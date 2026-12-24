@@ -55,6 +55,19 @@ Initial product types:
 - Baby Grow
 - Children's Sweatshirt
 
+
+**Product-type to subcategory mapping:**
+
+| Product type | Subcategory |
+|---|---|
+| T-Shirt | Literary Clothing |
+| Sweatshirt | Literary Clothing |
+| Baby Grow | Children's Literary Clothing |
+| Children's Sweatshirt | Children's Literary Clothing |
+
+Christmas Jumper remains a draft product-type extension under Literary Clothing until its taxonomy extension is formally approved.
+
+
 ### Home
 Approved subcategories:
 - Bookish Accessories
@@ -77,6 +90,26 @@ Initial product types:
 
 **Important:** This is an initial dictionary based on the manually reviewed sample, not an exhaustive list. New subcategories and product types may be added when supported by product-page evidence.
 
+## 3.1 Draft extensions for title-based suggestions
+
+The rule-based classifier uses the following additional labels to create a
+review queue for unreviewed products. These are draft values, not approved
+taxonomy changes. Confirm them against product pages and reconcile them with
+the initial dictionary before applying classifications to the validated data.
+
+| Source category | Draft subcategories | Draft product types |
+|---|---|---|
+| Art | Literary Prints | Tarot Art Print, Poster Print, Wall Art Print, Book Page Print |
+| Books | Book Subscriptions, Reading Journals | Book Subscription, Blind Date with a Book, Mini Library, Reader's Journal, Poetry Book, Book Bundle |
+| Clothing | Literary Clothing | Christmas Jumper |
+| Home | Home Fragrance and Decor, Bookish Accessories | Candle, Cushion Cover, Patch, Tea Towel, Personalised Book Bag |
+| Stationery | Greeting Cards and Postcards, Desk Accessories, Literary Stationery | Greeting Card, Postcard, Bookmark Bundle, Sticker, Sticker Bundle, List Pad, Calendar, Pen Pot, Temporary Tattoos, Postcard Holder |
+
+Rule-based suggestions are based on product names only. A suggested label,
+including a High confidence suggestion, remains `pending` until checked against
+the product page. Products without a clear title match are left for manual
+classification.
+
 ## 4. Classification Rules
 
 1. Use the product name and publicly visible product-page information.
@@ -88,7 +121,10 @@ Initial product types:
 7. If a product belongs to multiple collections, preserve the original category-membership information separately.
 8. If evidence is insufficient, flag the record rather than guessing.
 
+
 ## 5. Confidence Levels
+
+For manual product classification:
 
 ### High
 The product name and available product-page evidence clearly support the classification.
@@ -99,7 +135,14 @@ The classification is reasonable, but some product details or intended use remai
 ### Low
 The classification is uncertain or based on incomplete evidence.
 
-Low-confidence products should receive manual review before final classification.
+For automated title-based suggestions, confidence represents the strength of the title-rule match only. It does not establish product-page verification.
+
+- High: Explicit and specific title evidence.
+- Medium: Reasonable title match with some ambiguity.
+- Low: Weak or broad title match.
+
+Low-confidence suggestions should receive manual review before final classification. All automated suggestions remain `pending` until verified against available product evidence.
+
 
 ## 6. Verification Status
 

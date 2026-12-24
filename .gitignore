@@ -34,3 +34,6 @@ reports/data_quality/informational_data_gaps.csv
 
 # Local inventory
 reports/project_file_inventory.csv
+# Local classification working files
+/python/classify_products_v1_backup.py
+/reports/classification/unreviewed_product_names.csv
